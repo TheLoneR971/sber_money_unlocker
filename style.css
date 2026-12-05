@@ -1,42 +1,63 @@
+/* Основной фон и шрифт */
 body {
-	background: linear-gradient(135deg, #ff9a9e, #fad0c4, #fbc2eb); /* Vibrant gradient background */
+	background-color: #f2f3f5; /* Светло-серый фон, как в приложениях банков */
 	font-family: 'Arial', sans-serif;
 	margin: 0;
 	padding: 0;
 	text-align: center;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	min-height: 100vh; /* Центрируем контент по вертикали */
 }
 
+/* Заголовок */
 h1 {
-	color: #3f8277;
-	text-shadow: 2px 2px 5px #2e5d54;
-	font-size: 50px;
+	color: #108A00; /* Фирменный зеленый Сбербанка */
+	font-size: 42px;
 	font-weight: bold;
-	margin-top: 50px;
+	margin-top: 0;
+	margin-bottom: 15px;
+	letter-spacing: -1px;
 }
 
+/* Текст под заголовком */
 p {
-	color: #555;
-	font-size: 20px;
-	margin: 20px 0;
+	color: #333333;
+	font-size: 18px;
+	margin: 0 0 30px 0;
+	max-width: 500px;
+	line-height: 1.5;
+	padding: 0 20px;
 }
 
+/* Контейнер для кнопки */
+#click {
+	margin-bottom: 20px;
+}
+
+/* Кнопка */
 #click input {
-	padding: 20px 40px;
-	font-size: 25px;
+	padding: 15px 40px;
+	font-size: 20px;
 	font-weight: bold;
 	color: white;
-	background-color: #3f8277;
+	background-color: #108A00; /* Зеленый Сбер */
 	border: none;
-	border-radius: 6px;
+	border-radius: 12px; /* Более скругленные углы, как в современных приложениях */
 	cursor: pointer;
+	box-shadow: 0 4px 10px rgba(16, 138, 0, 0.3); /* Легкая тень для объема */
+	transition: background-color 0.2s ease;
 }
 
 #click input:hover {
-	background-color: #2e5d54;
+	background-color: #0c6b00; /* Темно-зеленый при наведении */
 }
 
+/* Слой со скримером (остается без изменений) */
 #scareImage {
-	display: flex;
+	display: none; /* По умолчанию скрыто, показывается через JS */
 	justify-content: center;
 	align-items: center;
 	position: fixed;
@@ -45,6 +66,7 @@ p {
 	width: 100vw;
 	height: 100vh;
 	background: black;
+	z-index: 9999; /* Чтобы перекрыть весь остальной сайт */
 }
 
 #scareImage img {
